@@ -3,9 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TWZZ9P9S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->
 <title>PrimeKey Analysis: Compare 3,000+ Singapore Property Projects | Navis Atlas</title>
-<meta name="description" content="PrimeKey Analysis scores Singapore condo projects on 8 proven factors: MRT, lease, GLS, rental yield and more. Compare projects and request your report on WhatsApp.">
-<meta name="keywords" content="PrimeKey Analysis, Navis Atlas, Singapore property analysis, condo comparison Singapore, property investment score, remaining lease, rental yield Singapore, GLS, URA master plan, HDB upgrader">
+<meta name="description" content="PrimeKey Analysis scores Singapore condo projects on 8 proven factors: MRT, lease, GLS, rental yield and more. Compare projects, explore property guides and request your report on WhatsApp.">
+<meta name="keywords" content="PrimeKey Analysis, Navis Atlas, Singapore property analysis, condo comparison Singapore, property investment score, remaining lease, rental yield Singapore, GLS, URA master plan, HDB upgrader, property selling checklist, Singapore condo comparison, PrimeKey Profiles, Chencharu Central Residences">
 <meta name="author" content="Kelvin Lim">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#0a1f5c">
@@ -36,6 +44,7 @@
     {"@type":"WebPage","@id":"https://primekeyanalysis.com/#webpage","url":"https://primekeyanalysis.com/","name":"PrimeKey Analysis: Compare 3,000+ Singapore Property Projects","isPartOf":{"@id":"https://primekeyanalysis.com/#website"},"about":{"@id":"https://primekeyanalysis.com/#service"},"inLanguage":"en-SG"},
     {"@type":"Person","@id":"https://primekeyanalysis.com/#kelvin","name":"Kelvin Lim","telephone":"+6593388999","email":"kelvinlim@email.com","address":{"@type":"PostalAddress","addressCountry":"SG"}},
     {"@type":"Service","@id":"https://primekeyanalysis.com/#service","name":"PrimeKey Analysis report","serviceType":"Property investment analysis","description":"A 0 to 8 score for Singapore property projects based on 8 performance factors, with a radar chart, side-by-side comparison and location mapping.","areaServed":{"@type":"Country","name":"Singapore"},"provider":{"@id":"https://primekeyanalysis.com/#kelvin"}},
+    {"@type":"ItemList","@id":"https://primekeyanalysis.com/#property-resources","name":"PrimeKey Analysis property guides and insights","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"name":"Property Selling Checklist","url":"https://primekeyanalysis.com/property-selling-checklist"},{"@type":"ListItem","position":2,"name":"The Centris vs The Quartz","url":"https://primekeyanalysis.com/centris-vs-quartz"},{"@type":"ListItem","position":3,"name":"PrimeKey Profiles","url":"https://primekeyanalysis.com/primekey-profiles"},{"@type":"ListItem","position":4,"name":"Chencharu Central Residences","url":"https://primekeyanalysis.com/chencharu"},{"@type":"ListItem","position":5,"name":"8 Key Property Fundamentals","url":"https://primekeyanalysis.com/8-key-property-fundamentals"},{"@type":"ListItem","position":6,"name":"Better Insights","url":"https://primekeyanalysis.com/better-insights"}]},
     {"@type":"FAQPage","mainEntity":[
       {"@type":"Question","name":"What is PrimeKey Analysis?","acceptedAnswer":{"@type":"Answer","text":"PrimeKey Analysis is a core feature of the Navis Atlas app. It scores Singapore property projects from 0 to 8 using 8 proven real estate performance factors, so you can compare over 3,000 projects."}},
       {"@type":"Question","name":"What are the 8 PrimeKey factors?","acceptedAnswer":{"@type":"Answer","text":"Proximity to MRT, remaining lease, HDB upgrader demand, future land sales, URA growth hotspots, project size, area rental yield and primary school access."}},
@@ -179,6 +188,20 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.9rem}
   section{padding:56px 0}
 }
 @media (max-width:520px){.report{grid-template-columns:1fr}}
+
+/* Guides and property insights cards */
+.resource-intro{max-width:760px;color:var(--muted);margin:0 0 28px}
+.resource-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.resource-card{display:flex;flex-direction:column;min-height:220px;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--card);box-shadow:0 8px 24px rgba(18,42,86,.06);text-decoration:none;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.resource-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,42,86,.12);border-color:var(--teal)}
+.resource-kicker{display:inline-flex;align-self:flex-start;margin-bottom:14px;padding:5px 10px;border-radius:999px;background:var(--teal-soft);color:var(--teal);font-size:.74rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.resource-card h3{font-size:1.22rem;margin:0 0 10px;color:var(--ink)}
+.resource-card p{margin:0 0 20px;color:var(--muted);font-size:.94rem;line-height:1.55}
+.resource-link{margin-top:auto;color:var(--teal);font-weight:800;font-size:.92rem}
+.resource-card:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
+@media(max-width:850px){.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.resource-grid{grid-template-columns:1fr}.resource-card{min-height:unset}}
+
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -196,6 +219,7 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.9rem}
           <li><a href="#factors">Factors</a></li>
           <li><a href="#scoring">Scoring</a></li>
           <li><a href="#report">Report</a></li>
+          <li><a href="#resources">Guides &amp; Insights</a></li>
           <li><a href="#faq">FAQ</a></li>
           <li><a href="#about">About</a></li>
         </ul>
@@ -312,6 +336,52 @@ footer{padding:28px 0;text-align:center;color:var(--muted);font-size:.9rem}
       <details><summary>What is a good PrimeKey score?</summary><p>A score of 6 or above highlights a high-conviction asset backed by multiple structural demand drivers.</p></details>
       <details><summary>What does the Comparison Report include?</summary><p>A visual radar chart, an 8-factor deep dive, side-by-side comparison, interactive location mapping, an investment potential assessment and target audience profiling.</p></details>
       <details><summary>How do I request a report?</summary><p>Message Kelvin Lim on <a href="https://wa.me/6593388999?text=Hi%20Kelvin%2C%20I%27d%20like%20to%20request%20a%20PrimeKey%20report." target="_blank" rel="noopener">WhatsApp at +65 9338 8999</a> or email <a href="mailto:kelvinlim@email.com">kelvinlim@email.com</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+
+<section id="resources" aria-labelledby="resources-title">
+  <div class="wrap">
+    <h2 id="resources-title">Property guides, profiles &amp; insights</h2>
+    <p class="resource-intro">Explore practical Singapore property guides and PrimeKey case studies. From planning your sale to comparing projects and understanding buyer priorities, these resources help you look beyond headline prices and assess the fundamentals.</p>
+    <div class="resource-grid" aria-label="PrimeKey Analysis guides and insights">
+      <a class="resource-card" href="https://primekeyanalysis.com/property-selling-checklist">
+        <span class="resource-kicker">Seller guide</span>
+        <h3>Property Selling Checklist</h3>
+        <p>A practical checklist covering sale preparation, pricing, cash proceeds, buyer offers, timelines and handover.</p>
+        <span class="resource-link">Explore page <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="resource-card" href="https://primekeyanalysis.com/centris-vs-quartz">
+        <span class="resource-kicker">Project comparison</span>
+        <h3>The Centris vs The Quartz</h3>
+        <p>Explore how two Singapore residential projects can produce different outcomes despite similar headline characteristics.</p>
+        <span class="resource-link">Explore page <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="resource-card" href="https://primekeyanalysis.com/primekey-profiles">
+        <span class="resource-kicker">Buyer profiles</span>
+        <h3>PrimeKey Profiles</h3>
+        <p>See how the same property may score differently when assessed against the priorities of different buyer profiles.</p>
+        <span class="resource-link">Explore page <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="resource-card" href="https://primekeyanalysis.com/chencharu">
+        <span class="resource-kicker">New launch review</span>
+        <h3>Chencharu Central Residences</h3>
+        <p>Review the PrimeKey score, eight property fundamentals, strengths and trade-offs of Chencharu Central Residences.</p>
+        <span class="resource-link">Explore page <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="resource-card" href="https://primekeyanalysis.com/8-key-property-fundamentals">
+        <span class="resource-kicker">Research framework</span>
+        <h3>8 Key Property Fundamentals</h3>
+        <p>Understand the eight fundamentals used to compare properties and shortlist with greater clarity.</p>
+        <span class="resource-link">Explore page <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="resource-card" href="https://primekeyanalysis.com/better-insights">
+        <span class="resource-kicker">Property case study</span>
+        <h3>Better Insights</h3>
+        <p>Compare The Pier at Robertson and Cairnhill Crest, and discover why tenure and address alone do not tell the whole story.</p>
+        <span class="resource-link">Explore page <span aria-hidden="true">→</span></span>
+      </a>
     </div>
   </div>
 </section>
